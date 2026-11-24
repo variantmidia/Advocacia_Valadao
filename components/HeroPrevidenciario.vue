@@ -58,7 +58,6 @@
             Fale pelo WhatsApp
           </a>
           <p class="hero__contact-note">
-            <span aria-hidden="true">🔒</span>
             Clique para falar com nossa equipe jurídica no WhatsApp.
             Atendimento humano, rápido e em linguagem simples.
           </p>
