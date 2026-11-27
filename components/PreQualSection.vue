@@ -19,13 +19,15 @@
       <div class="prequal__body">
         <!-- Left: text -->
         <div class="prequal__text-col">
-          <p class="label reveal">Quanto você pode ter direito</p>
+          <p class="label reveal">Valores de referência</p>
           <h2 id="prequal-title" class="section-title reveal reveal--delay-1">
-            Conheça os Valores<br>de Referência
+            O tempo de empresa pode fazer diferença na análise do seu caso.
           </h2>
           <p class="prequal__desc reveal reveal--delay-2">
-            Quanto mais tempo você esteve na empresa, maiores tendem a ser os direitos
-            acumulados: FGTS, férias, 13º, horas extras, adicional noturno.<br><br>
+            Salário, duração do vínculo, depósitos de FGTS e eventuais verbas não pagas
+            ajudam a entender sua situação. O tempo trabalhado, sozinho, não determina
+            um valor a receber. Férias, 13º, horas extras e adicional noturno dependem
+            das condições de cada caso.<br><br>
             Atendimento para trabalhadores com pelo menos 6 meses na mesma empresa
             ou que sofreram acidente de trabalho.
           </p>
@@ -48,6 +50,11 @@
 
         <!-- Right: value grid -->
         <div class="prequal__grid-col reveal reveal--delay-1">
+          <p class="prequal__note">
+            Simulação histórica: o cálculo original considerou o salário mínimo
+            vigente à época de sua elaboração. Os valores abaixo não foram atualizados
+            para o salário mínimo atual e não são uma estimativa individual do seu caso.
+          </p>
           <div class="prequal__grid">
             <div
               v-for="(faixa, idx) in faixas"
@@ -59,13 +66,16 @@
               <span class="prequal__card-label">de trabalho na empresa</span>
               <div class="prequal__card-divider" aria-hidden="true"></div>
               <span class="prequal__card-value">{{ faixa.valor }}</span>
-              <span class="prequal__card-sublabel">valores médios de referência*</span>
+              <span class="prequal__card-sublabel">referências de simulação histórica*</span>
             </div>
           </div>
           <p class="prequal__disclaimer">
-            * Os valores apresentados são estimativas baseadas em casos anteriores
-            e não constituem promessa ou garantia de resultado. Cada caso possui
-            suas próprias particularidades. OAB/SP 267.973 — Provimento 205/2021.
+            * Valores históricos de caráter ilustrativo, calculados com base no salário
+            mínimo vigente à época da elaboração da simulação. Não representam valores
+            atuais, resultados obtidos pelo escritório, promessa ou garantia de resultado.
+            O tempo de empresa, por si só, não assegura o recebimento das quantias indicadas.
+            A existência de direitos e os valores eventualmente devidos dependem da análise
+            dos documentos, das verbas já pagas e das particularidades de cada caso.
           </p>
         </div>
       </div>
@@ -224,8 +234,8 @@ useIntersectionReveal()
 }
 
 .prequal__disclaimer {
-  font-size: 0.68rem;
-  color: rgba(122, 115, 103, 0.6);
+  font-size: 0.82rem;
+  color: #b8afa1;
   line-height: 1.65;
   padding-top: var(--space-sm);
   border-top: 1px solid var(--color-border-subtle);
