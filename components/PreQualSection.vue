@@ -231,6 +231,14 @@ useIntersectionReveal()
   border-top: 1px solid var(--color-border-subtle);
 }
 
+@media (min-width: 901px) {
+  .prequal__disclaimer {
+    font-size: 0.875rem;
+    color: #b8afa1;
+    line-height: 1.75;
+  }
+}
+
 @media (max-width: 900px) {
   .prequal__body {
     grid-template-columns: 1fr;
